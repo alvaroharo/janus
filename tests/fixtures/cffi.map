@@ -1,0 +1,3 @@
+# Respuestas simuladas de curl_cffi (regex<TAB>fichero<TAB>código)
+siteblocked\.example/johndoe99	http/blocked_ok.html	200
+sitebot\.example/johndoe99	http/blocked_ok.html	200

@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Dependencias
+        run: sudo apt-get update && sudo apt-get install -y jq gawk dnsutils
+
+      - name: Permisos de ejecución
+        run: chmod +x janus.sh install.sh tests/smoke.sh tests/mocks/bin/*
+
+      - name: Sintaxis
+        run: |
+          for f in janus.sh install.sh lib/*.sh modules/*/*.sh tests/smoke.sh; do bash -n "$f"; done
+          python3 -m py_compile py/janus_py/*.py
+
+      - name: Pruebas (sin red, respuestas simuladas)
+        run: ./tests/smoke.sh

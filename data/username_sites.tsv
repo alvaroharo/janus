@@ -1,0 +1,57 @@
+# nombre	url de comprobación ({} = usuario)	método	firma	url de perfil
+# métodos: status (200 = existe, sin seguir redirecciones) · json (filtro jq no vacío = existe)
+#          absent (si la firma NO aparece = existe) · present (si la firma aparece = existe)
+GitHub	https://api.github.com/users/{}	json	.login	https://github.com/{}
+GitLab	https://gitlab.com/api/v4/users?username={}	json	.[0].id	https://gitlab.com/{}
+Codeberg	https://codeberg.org/api/v1/users/{}	json	.login	https://codeberg.org/{}
+Gitee	https://gitee.com/api/v5/users/{}	json	.login	https://gitee.com/{}
+Bitbucket	https://bitbucket.org/{}/	status		https://bitbucket.org/{}
+Docker Hub	https://hub.docker.com/v2/users/{}/	json	.username	https://hub.docker.com/u/{}
+npm	https://www.npmjs.com/~{}	status		https://www.npmjs.com/~{}
+PyPI	https://pypi.org/user/{}/	status		https://pypi.org/user/{}/
+Hugging Face	https://huggingface.co/api/users/{}/overview	json	.user	https://huggingface.co/{}
+Kaggle	https://www.kaggle.com/{}	status		https://www.kaggle.com/{}
+Replit	https://replit.com/@{}	status		https://replit.com/@{}
+Dev.to	https://dev.to/api/users/by_username?url={}	json	.id	https://dev.to/{}
+HackerNews	https://hacker-news.firebaseio.com/v0/user/{}.json	json	.id	https://news.ycombinator.com/user?id={}
+Keybase	https://keybase.io/_/api/1.0/user/lookup.json?usernames={}	json	.them[0].id	https://keybase.io/{}
+Reddit	https://www.reddit.com/user/{}/about.json	json	.data.name	https://www.reddit.com/user/{}
+Mastodon (mastodon.social)	https://mastodon.social/api/v1/accounts/lookup?acct={}	json	.id	https://mastodon.social/@{}
+Bluesky	https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor={}.bsky.social	json	.did	https://bsky.app/profile/{}.bsky.social
+Telegram	https://t.me/{}	present	tgme_page_title	https://t.me/{}
+Medium	https://medium.com/@{}	status		https://medium.com/@{}
+Pastebin	https://pastebin.com/u/{}	status		https://pastebin.com/u/{}
+Linktree	https://linktr.ee/{}	status		https://linktr.ee/{}
+About.me	https://about.me/{}	status		https://about.me/{}
+Patreon	https://www.patreon.com/{}	status		https://www.patreon.com/{}
+SoundCloud	https://soundcloud.com/{}	status		https://soundcloud.com/{}
+Bandcamp	https://bandcamp.com/{}	status		https://bandcamp.com/{}
+Vimeo	https://vimeo.com/{}	status		https://vimeo.com/{}
+Flickr	https://www.flickr.com/people/{}	status		https://www.flickr.com/people/{}
+DeviantArt	https://www.deviantart.com/{}	status		https://www.deviantart.com/{}
+Behance	https://www.behance.net/{}	status		https://www.behance.net/{}
+Dribbble	https://dribbble.com/{}	status		https://dribbble.com/{}
+Unsplash	https://unsplash.com/@{}	status		https://unsplash.com/@{}
+Wattpad	https://www.wattpad.com/api/v3/users/{}	json	.username	https://www.wattpad.com/user/{}
+Steam	https://steamcommunity.com/id/{}	absent	The specified profile could not be found	https://steamcommunity.com/id/{}
+Chess.com	https://api.chess.com/pub/player/{}	json	.player_id	https://www.chess.com/member/{}
+Lichess	https://lichess.org/api/user/{}	json	.id	https://lichess.org/@/{}
+Minecraft	https://api.mojang.com/users/profiles/minecraft/{}	json	.id	https://namemc.com/profile/{}
+Duolingo	https://www.duolingo.com/2017-06-30/users?username={}	json	.users[0].id	https://www.duolingo.com/profile/{}
+itch.io	https://{}.itch.io/	status		https://{}.itch.io
+Trello	https://trello.com/1/Members/{}	json	.id	https://trello.com/{}
+LeetCode	https://leetcode.com/u/{}/	status		https://leetcode.com/u/{}/
+Product Hunt	https://www.producthunt.com/@{}	status		https://www.producthunt.com/@{}
+SlideShare	https://www.slideshare.net/{}	status		https://www.slideshare.net/{}
+Internet Archive	https://archive.org/details/@{}	status		https://archive.org/details/@{}
+Gravatar	https://en.gravatar.com/{}.json	json	.entry[0].id	https://gravatar.com/{}
+TryHackMe	https://tryhackme.com/api/v2/public-profile?username={}	json	.data.id	https://tryhackme.com/p/{}
+Hack The Box (foro)	https://forum.hackthebox.com/u/{}.json	json	.user.id	https://forum.hackthebox.com/u/{}
+Discourse Meta	https://meta.discourse.org/u/{}.json	json	.user.id	https://meta.discourse.org/u/{}
+Spotify	https://open.spotify.com/user/{}	status		https://open.spotify.com/user/{}
+Twitch	https://www.twitch.tv/{}	present	"isLiveBroadcast"|content="twitch.tv/{}"	https://www.twitch.tv/{}
+Imgur	https://imgur.com/user/{}	status		https://imgur.com/user/{}
+Pinterest	https://www.pinterest.com/{}/	present	"profileOwner"|og:type" content="profile	https://www.pinterest.com/{}/
+Kick	https://kick.com/api/v2/channels/{}	json	.id	https://kick.com/{}
+Snapchat	https://www.snapchat.com/add/{}	present	"username":"{}"	https://www.snapchat.com/add/{}
+VK	https://vk.com/{}	absent	error404|Page not found	https://vk.com/{}

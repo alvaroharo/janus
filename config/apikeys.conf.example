@@ -1,0 +1,25 @@
+# =============================================================================
+#  Janus - API keys  (~/.config/janus/apikeys.conf)  · permisos 600
+#  Todas son opcionales. También: janus config set-key NOMBRE
+# =============================================================================
+
+# Have I Been Pwned  ->  https://haveibeenpwned.com/API/Key
+HIBP_API_KEY=
+
+# LeakCheck (sin clave: API pública para email/usuario)  ->  https://leakcheck.io/settings
+LEAKCHECK_API_KEY=
+
+# Intelligence X  ->  https://intelx.io/account?tab=developer
+INTELX_API_KEY=
+
+# GitHub  ->  https://github.com/settings/tokens
+GITHUB_TOKEN=
+
+# NumVerify  ->  https://numverify.com/dashboard
+NUMVERIFY_API_KEY=
+
+# Google Custom Search  ->  https://console.cloud.google.com/apis/credentials
+GOOGLE_API_KEY=
+
+# Google CSE (ID del motor)  ->  https://programmablesearchengine.google.com
+GOOGLE_CSE_ID=

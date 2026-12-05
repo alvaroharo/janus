@@ -1,0 +1,22 @@
+# Autocompletado bash para Janus
+_janus_complete() {
+    local cur prev cmd w
+    cur="${COMP_WORDS[COMP_CWORD]}"; prev="${COMP_WORDS[COMP_CWORD-1]}"
+    local cmds="buscar historial ver dorks clave modulos config deps doctor version help"
+    local opts="--activo --tor --proxy --verbose --json --quiet --no-color --help"
+    cmd=""; for w in "${COMP_WORDS[@]:1:COMP_CWORD-1}"; do [[ "$w" != -* ]] && { cmd="$w"; break; }; done
+    case "$prev" in
+        -i) COMPREPLY=($(compgen -f -- "$cur")); return ;;
+        --tipo) COMPREPLY=($(compgen -W "phone email username" -- "$cur")); return ;;
+        set-key|unset-key)
+            local root; root="$(dirname "$(readlink -f "$(command -v janus)")")"
+            COMPREPLY=($(compgen -W "$(grep -v '^#' "$root/data/apikeys.catalog" | cut -d'|' -f1)" -- "$cur")); return ;;
+    esac
+    case "$cmd" in
+        "")     COMPREPLY=($(compgen -W "$cmds $opts" -- "$cur")) ;;
+        buscar) COMPREPLY=($(compgen -W "-i --tipo -m $opts" -- "$cur")) ;;
+        config) COMPREPLY=($(compgen -W "keys set-key unset-key keys-info show set edit" -- "$cur")) ;;
+        deps)   COMPREPLY=($(compgen -W "check install python jq wmn" -- "$cur")) ;;
+    esac
+}
+complete -F _janus_complete janus

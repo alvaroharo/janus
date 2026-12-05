@@ -1,0 +1,13 @@
+# comando|paquete_apt|nivel(required/optional)|descripción
+bash|bash|required|Intérprete
+curl|curl|required|Cliente HTTP
+jq|(propio)|required|Procesado JSON (binario oficial que descarga Janus)
+dig|dnsutils|required|Consultas DNS (MX de emails)
+python3|python3|required|Helpers Python
+python3-venv|python3-venv|required|Entorno Python propio (phonenumbers)
+flock|util-linux|required|Bloqueos entre procesos
+awk|gawk|required|Procesado de texto
+shuf|coreutils|required|Utilidades base
+sherlock|sherlock|optional|Usuarios en cientos de redes sociales
+tor|tor|optional|Anonimato vía Tor
+torsocks|torsocks|optional|Encapsular herramientas en Tor

@@ -1,0 +1,5 @@
+# Autocompletado de Janus para zsh (reutiliza el de bash mediante bashcompinit)
+# Añade a tu ~/.zshrc:   source /opt/janus/data/janus.zsh-completion
+(( $+functions[compdef] )) || { autoload -Uz compinit && compinit -C; }
+autoload -Uz bashcompinit && bashcompinit
+source "${${(%):-%x}:A:h}/janus.bash-completion"

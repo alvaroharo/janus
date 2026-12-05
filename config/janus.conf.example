@@ -1,0 +1,34 @@
+# =============================================================================
+#  Janus - configuración  (~/.config/janus/janus.conf)
+#  Formato CLAVE=valor. Las opciones de la línea de comandos tienen prioridad.
+# =============================================================================
+
+# Región para teléfonos escritos sin prefijo internacional (ES, MX, AR, CO, US…)
+JANUS_PHONE_REGION=ES
+
+# Peticiones simultáneas por módulo y timeout HTTP (s)
+JANUS_THREADS=10
+JANUS_TIMEOUT=15
+JANUS_RETRIES=2
+
+# Pausa mínima entre peticiones al mismo sitio (s): evita bloqueos
+JANUS_RATE_DELAY=0.5
+
+# Caché de respuestas (s)
+JANUS_USE_CACHE=1
+JANUS_CACHE_TTL=3600
+
+# Proxy HTTP/SOCKS (ej: socks5h://127.0.0.1:1080) y Tor
+JANUS_PROXY=
+JANUS_USE_TOR=0
+JANUS_TOR_PROXY=socks5h://127.0.0.1:9050
+
+# DNS: auto = DNS sobre HTTPS si hay Tor/proxy (sin fugas), si no dig
+JANUS_DNS_MODE=auto
+
+# User-Agent: rotate | fixed
+JANUS_UA_MODE=rotate
+
+# Colores: auto | always | never
+JANUS_COLOR=auto
+JANUS_LOG_LEVEL=INFO

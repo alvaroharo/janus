@@ -1,0 +1,17 @@
+# tipo_objetivo	categoría	plantilla ({} = objetivo, {u} = usuario de un email, {f} = formatos de teléfono con OR)
+email	menciones	"{}"
+email	documentos	"{}" (ext:pdf OR ext:doc OR ext:docx OR ext:xls OR ext:xlsx OR ext:csv OR ext:txt)
+email	pastes	"{}" (site:pastebin.com OR site:paste.ee OR site:justpaste.it OR site:controlc.com)
+email	redes	"{}" (site:linkedin.com OR site:facebook.com OR site:x.com OR site:twitter.com OR site:instagram.com)
+email	código	"{}" (site:github.com OR site:gitlab.com OR site:stackoverflow.com)
+email	usuario	"{u}" -"{}"
+username	menciones	"{}"
+username	redes	"{}" (site:x.com OR site:twitter.com OR site:instagram.com OR site:tiktok.com OR site:facebook.com OR site:reddit.com)
+username	código	"{}" (site:github.com OR site:gitlab.com OR site:stackoverflow.com)
+username	foros	"{}" (inurl:profile OR inurl:user OR inurl:member OR inurl:u/)
+username	pastes	"{}" (site:pastebin.com OR site:paste.ee OR site:justpaste.it)
+phone	menciones	{f}
+phone	anuncios	({f}) (site:milanuncios.com OR site:wallapop.com OR site:olx.com OR site:craigslist.org OR site:facebook.com/marketplace)
+phone	empresas	({f}) (site:paginasamarillas.es OR site:infoempresa.com OR site:einforma.com OR site:yelp.com)
+phone	documentos	({f}) (ext:pdf OR ext:doc OR ext:xls OR ext:csv)
+phone	spam	({f}) (site:listaspam.com OR site:tellows.es OR site:quienmellama.es OR site:whocalledme.com)

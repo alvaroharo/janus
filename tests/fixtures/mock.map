@@ -1,0 +1,27 @@
+# regex	fichero	[código]
+leakcheck\.io/api/public	http/leakcheck.json
+api\.github\.com/users/johndoe99$	http/gh_user.json
+api\.github\.com/users/johndoe99/orgs	http/gh_orgs.json
+api\.github\.com/users/johndoe99/repos	http/gh_repos.json
+api\.github\.com/users/johndoe99/events	http/gh_events.json
+api\.github\.com/users/johndoe99/gpg_keys	http/empty_array.json
+github\.com/johndoe99\.keys	http/gh_keys.txt
+api\.chess\.com/pub/player/johndoe99	http/chess.json
+cloudflare-dns\.com/dns-query\?name=example\.com&type=A$	http/doh_a.json
+cloudflare-dns\.com/dns-query\?name=nx\.example\.com	http/doh_nx.json
+raw\.githubusercontent\.com/WebBreacher/WhatsMyName	http/wmn-data.json
+siteyes\.example/api/johndoe99	http/wmn_yes.json
+siteno\.example/johndoe99	http/wmn_no.html
+sitepost\.example/check	http/wmn_post.json
+sitecode\.example/johndoe99	http/wmn_yes.json	404
+wmn-github\.example/johndoe99	http/wmn_gh.json
+api\.pwnedpasswords\.com/range/	http/pwned_range.txt
+siteall\.example/	http/any_user.html
+sitebot\.example/johndoe99	http/bot.html
+siteerr\.example/johndoe99	http/errpage.html
+www\.reddit\.com/user/johndoe99	http/reddit_profile.html
+avatars\.example/	http/avatar.png
+api\.chess\.com/pub/player/jdoe99	http/chess.json
+siteslow\.example/slowuser	http/any_user.html	200	-	40
+siteblocked\.example/johndoe99	http/bot.html	403
+192\.168\.1\.1/	http/any_user.html	200

@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# dig falso para pruebas: lee tests/fixtures/zone.txt
+ZONE="${JANUS_TEST_ZONE:?}"
+name="" type="A" mode=short args=()
+for a in "$@"; do
+    case "$a" in
+        +short) mode=short ;; +noall|+answer) [[ "$mode" != comments ]] && mode=answer ;; +comments) mode=comments ;;
+        +*|@*) ;; -*) ;;
+        A|AAAA|MX|NS|TXT|SOA|CAA|SRV|CNAME|PTR|DS|DNSKEY|HTTPS|ANY|AXFR) type="$a" ;;
+        *) name="${a%.}" ;;
+    esac
+done
+recs="$(awk -v n="$name" -v t="$type" 'tolower($1)==tolower(n) && (t=="ANY" || $2==t) {$1="";$2=""; sub(/^  /,""); print}' "$ZONE")"
+if [[ "$type" == AXFR ]]; then echo "; Transfer failed."; exit 0; fi
+# Wildcard nunca; status
+if [[ "$mode" == comments ]]; then
+    if awk -v n="$name" 'tolower($1)==tolower(n){f=1} END{exit !f}' "$ZONE"; then echo ";; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 1"
+    else echo ";; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 1"; fi
+    exit 0
+fi
+[[ -n "$recs" ]] && printf '%s\n' "$recs"
+exit 0

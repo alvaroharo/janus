@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Paquetes y temporales
+*.tar.gz
+*.log
+*.swp
+*~
+.DS_Store
+tests/tmp/
+
+# Nunca subir claves ni datos de búsquedas (por si se copian aquí por error)
+apikeys.conf
+janus.conf
+cases/

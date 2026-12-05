@@ -1,0 +1,19 @@
+# tipo<TAB>regex (MX en minúsculas)<TAB>proveedor
+mx	aspmx\.l\.google\.com|googlemail\.com|smtp\.google\.com	Google (Gmail / Workspace)
+mx	mail\.protection\.outlook\.com|olc\.protection\.outlook\.com|hotmail\.com	Microsoft (Outlook / 365)
+mx	yahoodns\.net|yahoo\.com	Yahoo Mail
+mx	icloud\.com|me\.com	iCloud Mail
+mx	protonmail\.ch|proton\.me	Proton Mail
+mx	tutanota\.de|tuta\.	Tuta (Tutanota)
+mx	zoho\.(com|eu)	Zoho Mail
+mx	gmx\.(net|com|de)|web\.de	GMX / WEB.DE
+mx	yandex\.(net|ru)	Yandex Mail
+mx	mail\.ru	Mail.ru
+mx	fastmail\.com|messagingengine\.com	Fastmail
+mx	pphosted\.com|ppe-hosted\.com	Proofpoint (corporativo)
+mx	mimecast\.com	Mimecast (corporativo)
+mx	ovh\.net	OVHcloud
+mx	ionos\.|1and1\.	IONOS
+mx	secureserver\.net	GoDaddy
+mx	amazonaws\.com|amazonses\.com	Amazon (SES / WorkMail)
+mx	telefonica\.net|movistar\.	Movistar / Telefónica

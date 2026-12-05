@@ -1,0 +1,8 @@
+# NOMBRE|servicio|dónde conseguirla|módulos que la usan
+HIBP_API_KEY|Have I Been Pwned|https://haveibeenpwned.com/API/Key|leaks (email)
+LEAKCHECK_API_KEY|LeakCheck (sin clave: API pública para email/usuario)|https://leakcheck.io/settings|leaks (email, usuario, teléfono)
+INTELX_API_KEY|Intelligence X|https://intelx.io/account?tab=developer|leaks (todo)
+GITHUB_TOKEN|GitHub|https://github.com/settings/tokens|github_recon (más cuota y búsqueda por email)
+NUMVERIFY_API_KEY|NumVerify|https://numverify.com/dashboard|phone_lookup
+GOOGLE_API_KEY|Google Custom Search|https://console.cloud.google.com/apis/credentials|dorks (ejecutarlos)
+GOOGLE_CSE_ID|Google CSE (ID del motor)|https://programmablesearchengine.google.com|dorks (ejecutarlos)

@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# maigret falso: escribe un informe JSON "simple" en --folderoutput
+[[ "$1" == --help ]] && { echo "usage: maigret [--timeout T] [--retries R] [--max-connections N] [--no-recursion] USERNAME"; exit 0; }
+u="$1"; out="."; args="$*"
+while (( $# )); do [[ "$1" == --folderoutput ]] && out="$2"; shift; done
+mkdir -p "$out"; printf '%s\n' "$args" >"$out/args.txt"
+cat >"$out/report_${u}_simple.json" <<J
+{"Steam": {"username": "$u", "url_user": "https://steamcommunity.com/id/$u", "status": {"status": "Claimed", "ids": {"fullname": "Johnny D", "location": "Valencia"}}},
+ "Pinterest": {"username": "$u", "url_user": "https://www.pinterest.com/$u/", "status": {"status": "Available", "ids": {}}},
+ "Keybase": {"username": "$u", "url_user": "https://keybase.io/$u", "status": {"status": "Claimed", "ids": {"bio": "infosec and coffee"}}}}
+J
+echo "[+] Steam: https://steamcommunity.com/id/$u"

@@ -1,0 +1,4 @@
+example.com A 93.184.215.14
+example.com MX 10 example-com.mail.protection.outlook.com.
+gmail.com MX 5 gmail-smtp-in.l.google.com.
+gmail.com MX 10 alt1.gmail-smtp-in.l.google.com.

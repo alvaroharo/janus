@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# sherlock falso para pruebas
+echo "[*] Checking username $1 on:"
+echo "[+] Reddit: https://www.reddit.com/user/$1"
+echo "[+] GitHub: https://www.github.com/$1"
