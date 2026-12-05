@@ -7,11 +7,15 @@ Herramienta de terminal para investigar **un teléfono, un email o un nombre de 
 fuentes abiertas y ver el resultado en una ficha en pantalla. Bash como núcleo y Python solo para
 analizar teléfonos (`phonenumbers`), leer perfiles y dibujar la ficha.
 
-<!--
-Capturas: guárdalas en docs/img/ y quita este comentario.
-![Menú](docs/img/menu.png)
-![Ficha](docs/img/ficha.png)
--->
+## Capturas
+
+| Menú | Ayuda (`janus -h`) |
+|---|---|
+| ![Menú principal](docs/img/menu.png) | ![Ayuda](docs/img/ayuda.png) |
+
+| Ajustes | Diagnóstico |
+|---|---|
+| ![Ajustes](docs/img/ajustes.png) | ![Diagnóstico](docs/img/diagnostico.png) |
 
 ## Requisitos
 
