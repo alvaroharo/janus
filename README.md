@@ -9,13 +9,14 @@ analizar teléfonos (`phonenumbers`), leer perfiles y dibujar la ficha.
 
 ## Capturas
 
-| Menú | Ayuda (`janus -h`) |
-|---|---|
-| ![Menú principal](docs/img/menu.png) | ![Ayuda](docs/img/ayuda.png) |
-
-| Ajustes | Diagnóstico |
-|---|---|
-| ![Ajustes](docs/img/ajustes.png) | ![Diagnóstico](docs/img/diagnostico.png) |
+<p align="center">
+  <img src="docs/img/menu.png" alt="Menú principal" width="48%">
+  <img src="docs/img/ajustes.png" alt="Ajustes" width="48%">
+</p>
+<p align="center">
+  <img src="docs/img/diagnostico.png" alt="Diagnóstico" width="48%">
+  <img src="docs/img/ayuda.png" alt="Ayuda (janus -h)" width="48%">
+</p>
 
 ## Requisitos
 
